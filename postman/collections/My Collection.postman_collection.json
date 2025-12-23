@@ -1,0 +1,79 @@
+{
+  "info": {
+    "_postman_id": "3e3f6f73-1835-48c9-ab99-2b9eccfee68e",
+    "name": "chai or backend",
+    "description": "### Welcome to Postman! This is your first collection. \n\nCollections are your starting point for building and testing APIs. You can use this one to:\n\n• Group related requests\n• Test your API in real-world scenarios\n• Document and share your requests\n\nUpdate the name and overview whenever you’re ready to make it yours.\n\n[Learn more about Postman Collections.](https://learning.postman.com/docs/collections/collections-overview/)",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "User",
+      "item": [
+        {
+          "name": "Register",
+          "id": "9c4ed9f7-5df4-4642-99d2-a576ec939f1b",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "username",
+                  "value": "Rohitdagar",
+                  "type": "text"
+                },
+                {
+                  "key": "fullname",
+                  "value": "Rohit Dagar",
+                  "type": "text"
+                },
+                {
+                  "key": "password",
+                  "value": "Rohit123",
+                  "type": "text"
+                },
+                {
+                  "key": "email",
+                  "value": "rmdagar2006@gmail.com",
+                  "type": "text"
+                },
+                {
+                  "key": "avatar",
+                  "value": "",
+                  "type": "text"
+                },
+                {
+                  "key": "coverimage",
+                  "value": "",
+                  "type": "text"
+                }
+              ],
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8000/api/v1/users/register",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "v1",
+                "users",
+                "register"
+              ]
+            }
+          },
+          "response": []
+        }
+      ],
+      "id": "b0a28118-e18f-4ea9-8ce8-525003b31dab"
+    }
+  ]
+}
